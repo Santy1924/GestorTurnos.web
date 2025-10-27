@@ -1,0 +1,32 @@
+@model GestorTurnos.web.Data.Entities.Turno
+@{
+    ViewData["Title"] = "Llamar Turno";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-4">
+    <h2 class="text-center">Llamar Turno</h2>
+    <hr />
+
+    @if (ViewBag.Mensaje != null)
+    {
+        <div class="alert alert-info text-center">
+            @ViewBag.Mensaje
+        </div>
+    }
+    else if (Model != null)
+    {
+        <div class="card text-center shadow p-4">
+            <h3 class="text-success">Turno actual:</h3>
+            <h1 class="display-3 fw-bold">@Model.Numero</h1>
+            <p><strong>Afiliado:</strong> @Model.Afiliado?.Documento</p>
+            <p><strong>Caja:</strong> @Model.Caja?.Id</p>
+            <p><strong>Fecha solicitud:</strong> @Model.FechaHoraSolicitud.ToString("g")</p>
+        </div>
+    }
+
+    <div class="text-center mt-4">
+        <a class="btn btn-primary" asp-action="Llamar">Llamar siguiente</a>
+        <a class="btn btn-secondary" asp-action="Index">Volver a lista</a>
+    </div>
+</div>

@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GestorTurnos.web", "GestorTurnos.web\GestorTurnos.web.csproj", "{4849B39D-E53E-4839-96BE-9BD71FB03686}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GestorTurnos.test", "GestorTurnos.test\GestorTurnos.test.csproj", "{B17A0A83-DB4B-4394-97E8-F42C58169F7E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4849B39D-E53E-4839-96BE-9BD71FB03686}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4849B39D-E53E-4839-96BE-9BD71FB03686}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4849B39D-E53E-4839-96BE-9BD71FB03686}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4849B39D-E53E-4839-96BE-9BD71FB03686}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B17A0A83-DB4B-4394-97E8-F42C58169F7E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B17A0A83-DB4B-4394-97E8-F42C58169F7E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B17A0A83-DB4B-4394-97E8-F42C58169F7E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B17A0A83-DB4B-4394-97E8-F42C58169F7E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,61 @@
+@model IEnumerable<GestorTurnos.web.Data.Entities.Turno>
+
+@{
+    ViewData["Title"] = "Turno";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Turno</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+    <a class="btn btn-primary" asp-action="Llamar">Llamar siguiente turno</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Numero)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.FechaHoraSolicitud)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Atendido)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Afiliado)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Caja)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Numero)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.FechaHoraSolicitud)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Atendido)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Afiliado.Id)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Caja.Id)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.Id">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
